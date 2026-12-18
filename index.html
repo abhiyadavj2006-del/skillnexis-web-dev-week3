@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Profile Finder — Week 3 JavaScript + API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>GitHub Profile Finder</h1>
+    <p class="subtitle">Search any GitHub user — live data from the GitHub REST API</p>
+
+    <form id="search-form" class="search-form">
+      <input id="username" type="text" placeholder="Enter GitHub username…" value="abhiyadavj2006-del" required>
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="status" class="status"></p>
+    <section id="profile" class="profile hidden"></section>
+    <section id="repos" class="repos"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
